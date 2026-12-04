@@ -1,0 +1,293 @@
+/* ===== ОСНОВНОЙ ФОН ===== */
+
+html, body,
+#container-main,
+#container-main .content,
+.content,
+.container-main,
+.home-container,
+.profile-container {
+    background: #e5e5e5 !important;
+    color: #222 !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+}
+
+/* ===== ВЕРХНЯЯ ПАНЕЛЬ ===== */
+
+#header,
+.rbx-header,
+.navbar,
+.navbar-fixed-top {
+    background: #0879b9 !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+#header a,
+.rbx-header a,
+.navbar a {
+    color: white !important;
+}
+
+/* ===== УБРАТЬ SELECT / AGE ===== */
+
+#navbar-username [class*="age"],
+#navbar-username [class*="Age"],
+#navbar-username [class*="select"],
+#navbar-username [class*="Select"],
+#header [class*="age"],
+#header [class*="Age"],
+.rbx-header [class*="age"],
+.rbx-header [class*="Age"],
+.age-bracket,
+.age-label,
+.age-category,
+.age-rating,
+.age-verification-label {
+    display: none !important;
+}
+
+/* ===== КРАСНЫЙ ЛОГОТИП ===== */
+
+.navbar-brand img,
+#header .navbar-brand img,
+.rbx-header .navbar-brand img {
+    display: none !important;
+}
+
+.navbar-brand {
+    width: 110px !important;
+    height: 40px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.navbar-brand::after {
+    content: "ROBLOX" !important;
+    color: #f52217 !important;
+    font-family: Arial Black, Arial, sans-serif !important;
+    font-size: 23px !important;
+    font-weight: 1000 !important;
+    letter-spacing: -2px !important;
+}
+
+/* ===== БОКОВОЕ МЕНЮ ===== */
+
+.rbx-left-col,
+.left-col,
+#navigation {
+    background: white !important;
+    border-right: 1px solid #ccc !important;
+    box-shadow: none !important;
+}
+
+.rbx-left-col a,
+.left-col a,
+#navigation a {
+    color: #333 !important;
+}
+
+/* ===== ПРОФИЛЬ ПОД HOME ===== */
+
+/* Ссылка на профиль пользователя */
+.rbx-left-col a[href*="/users/"][href*="/profile"],
+.left-col a[href*="/users/"][href*="/profile"],
+#navigation a[href*="/users/"][href*="/profile"] {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    min-height: 55px !important;
+    padding: 8px 12px !important;
+    background: #fff !important;
+    color: #222 !important;
+    border: none !important;
+}
+
+/* Аватар */
+.rbx-left-col a[href*="/users/"][href*="/profile"] img,
+.left-col a[href*="/users/"][href*="/profile"] img,
+#navigation a[href*="/users/"][href*="/profile"] img {
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+}
+
+/* Приветствие */
+.rbx-left-col a[href*="/users/"][href*="/profile"] .text-nav::before,
+.left-col a[href*="/users/"][href*="/profile"] .text-nav::before,
+#navigation a[href*="/users/"][href*="/profile"] .text-nav::before {
+    content: "Hello, " !important;
+}
+
+/* Восклицательный знак */
+.rbx-left-col a[href*="/users/"][href*="/profile"] .text-nav::after,
+.left-col a[href*="/users/"][href*="/profile"] .text-nav::after,
+#navigation a[href*="/users/"][href*="/profile"] .text-nav::after {
+    content: "!" !important;
+}
+
+/* Текст профиля */
+.rbx-left-col a[href*="/users/"][href*="/profile"] .text-nav,
+.left-col a[href*="/users/"][href*="/profile"] .text-nav,
+#navigation a[href*="/users/"][href*="/profile"] .text-nav {
+    color: #222 !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+}
+
+/* ===== ПРОФИЛЬ ===== */
+
+.profile-header,
+.profile-header-content {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.profile-header h1,
+.profile-header h2,
+.profile-name,
+.profile-header-content h1 {
+    color: #111 !important;
+    font-weight: bold !important;
+}
+
+/* ===== АВАТАР ===== */
+
+.profile-avatar img,
+.profile-header .avatar img,
+.avatar-card img {
+    border-radius: 50% !important;
+}
+
+/* ===== ДРУЗЬЯ ===== */
+
+#friends-carousel,
+.friends-carousel,
+.friends-container,
+.friends-list,
+.friends-list-container {
+    background: white !important;
+    border: 1px solid #ddd !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+.friends-carousel img,
+.friends-list img,
+.friend img {
+    border-radius: 50% !important;
+}
+
+/* ===== КАРТОЧКИ ИГР ===== */
+
+.game-card,
+.game-card-container,
+.games-list .list-item,
+.home-page-game-grid .game-card {
+    background: white !important;
+    border: 1px solid #ccc !important;
+    border-radius: 2px !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,.15) !important;
+    overflow: hidden !important;
+}
+
+.game-card img,
+.game-card-container img {
+    border-radius: 0 !important;
+}
+
+/* ===== ЗАГОЛОВКИ ===== */
+
+h1, h2, h3,
+.section-header,
+.section-header h3 {
+    color: #222 !important;
+}
+
+/* ===== ЗЕЛЁНАЯ PLAY ===== */
+
+.btn-common-play-game-lg,
+.btn-common-play-game,
+button[class*="play-game"],
+a[class*="play-game"] {
+    background: #55a94f !important;
+    background-color: #55a94f !important;
+    border: 1px solid #438b3d !important;
+    color: white !important;
+    border-radius: 2px !important;
+}
+
+/* ===== ЗЕЛЁНАЯ JOIN ===== */
+
+button[class*="join"],
+a[class*="join"],
+.btn-join,
+button[data-testid*="join"],
+a[data-testid*="join"] {
+    background: #55a94f !important;
+    background-color: #55a94f !important;
+    border: 1px solid #438b3d !important;
+    color: white !important;
+    border-radius: 2px !important;
+}
+
+/* ===== ЗЕЛЁНАЯ ACCEPT ===== */
+
+button[class*="accept"],
+a[class*="accept"],
+.btn-accept,
+button[data-testid*="accept"],
+a[data-testid*="accept"] {
+    background: #55a94f !important;
+    background-color: #55a94f !important;
+    border: 1px solid #438b3d !important;
+    color: white !important;
+    border-radius: 2px !important;
+}
+
+/* ===== НАВЕДЕНИЕ ===== */
+
+.btn-common-play-game-lg:hover,
+.btn-common-play-game:hover,
+button[class*="play-game"]:hover,
+a[class*="play-game"]:hover,
+button[class*="join"]:hover,
+a[class*="join"]:hover,
+button[class*="accept"]:hover,
+a[class*="accept"]:hover {
+    background: #438f3e !important;
+    color: white !important;
+}
+
+/* ===== ПОЛЯ ВВОДА ===== */
+
+input,
+textarea {
+    border-radius: 0 !important;
+    border: 1px solid #bbb !important;
+}
+
+/* ===== ССЫЛКИ ===== */
+
+a {
+    text-decoration: none !important;
+}
+
+/* ===== СКРОЛЛБАР ===== */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #eee;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #aaa;
+    border-radius: 0;
+}
